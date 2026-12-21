@@ -11,9 +11,9 @@
     "start": "pnpm web && pnpm dev"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
-    "electron": "^44.9.3",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "electron": "^45.8.2",
+    "typescript": "^7.1.2"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
